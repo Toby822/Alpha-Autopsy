@@ -70,6 +70,8 @@ Signals are calculated only from prices available **at the preceding day's close
 signal at t−1  →  position for (t−1,t]  →  observed price return at t
 ```
 
+For a worked example of why the return that triggered a signal must stay out of its performance, see [Eigenquay Research’s guide to backtest timing](https://eigenquayresearch.bnpk6d5b8z.workers.dev/notes/backtesting-with-a-timeline/).
+
 The Python model produces `research/results.json`; the browser implementation independently recalculates metrics from those same raw prices and checks its output against the Python report. If you are new to quantitative finance, start with [the plain-English explanation](docs/START_HERE.md). See [the research methods](research/METHODS.md) for formulas and [the findings](research/FINDINGS.md) for interpretation.
 
 ## What is and isn't real
